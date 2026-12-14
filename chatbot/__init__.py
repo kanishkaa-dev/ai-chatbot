@@ -1,0 +1,1 @@
+"""NovaGear AI Chatbot package."""

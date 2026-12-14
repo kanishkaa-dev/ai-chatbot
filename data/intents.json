@@ -1,0 +1,352 @@
+{
+  "brand": {
+    "name": "NovaGear",
+    "tagline": "Smart Workspace & Audio Hardware",
+    "support_email": "support@novagear.store",
+    "support_phone": "+1 (800) 555-0194",
+    "hours": "Mon-Fri 8:00 AM - 8:00 PM EST, Sat 9:00 AM - 5:00 PM EST"
+  },
+  "intents": [
+    {
+      "tag": "greeting",
+      "category": "Conversation",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "is anyone there",
+        "hi there",
+        "hello support",
+        "hey nova",
+        "start chat",
+        "greetings"
+      ],
+      "responses": [
+        "Hello! Welcome to NovaGear. I'm Nova, your AI shopping & support assistant. How can I help you today?",
+        "Hi there! Thanks for visiting NovaGear. Ask me about products, pricing, order tracking, shipping, or returns!"
+      ],
+      "quick_replies": [
+        "Browse bestsellers",
+        "Track my order",
+        "Shipping & delivery",
+        "Return policy"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "category": "Conversation",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "thanks bye",
+        "that is all",
+        "have a nice day",
+        "talk to you later",
+        "done",
+        "exit chat",
+        "no more questions"
+      ],
+      "responses": [
+        "Thank you for visiting NovaGear! Feel free to open this chat anytime if you need help. Have a great day!",
+        "Goodbye! Thanks for chatting with NovaGear support. Reach out whenever you need us."
+      ],
+      "quick_replies": [
+        "Browse bestsellers",
+        "Contact human support"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "category": "Conversation",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thank you so much",
+        "appreciate it",
+        "that helped",
+        "awesome thanks",
+        "helpful",
+        "cheers",
+        "perfect thank you"
+      ],
+      "responses": [
+        "You're very welcome! Is there anything else I can assist you with today?",
+        "Glad I could help! Let me know if you have any other questions about our products or your order."
+      ],
+      "quick_replies": [
+        "Browse bestsellers",
+        "Check promo codes",
+        "No, that's all"
+      ]
+    },
+    {
+      "tag": "product_catalog",
+      "category": "Products",
+      "patterns": [
+        "what products do you sell",
+        "show me your catalog",
+        "what are your bestsellers",
+        "what do you have in stock",
+        "recommend a product",
+        "tell me about your headphones",
+        "show me keyboards and desks",
+        "what workspace gear do you offer",
+        "looking for wireless earbuds or monitor light",
+        "featured products"
+      ],
+      "responses": [
+        "Our top commercial workspace & audio products include:\n1. **NovaPods Pro ANC** ($179) — Hybrid active noise-canceling earbuds with 36h battery.\n2. **KeyCraft 75 Mechanical Keyboard** ($149) — Hot-swappable wireless aluminum keyboard.\n3. **LumiBar Studio Monitor Light** ($89) — Auto-dimming asymmetric desk lamp.\n4. **AeroStand Pro Laptop Riser** ($69) — CNC-machined ergonomic aluminum stand.\n\nWould you like details or specs on any of these?"
+      ],
+      "quick_replies": [
+        "Tell me about NovaPods Pro",
+        "Tell me about KeyCraft 75",
+        "Any bundle discounts?",
+        "Compare prices"
+      ],
+      "action": "show_products"
+    },
+    {
+      "tag": "product_novapods",
+      "category": "Products",
+      "patterns": [
+        "tell me about novapods pro",
+        "novapods pro specs",
+        "noise cancelling headphones price",
+        "how long does novapods battery last",
+        "are novapods waterproof",
+        "earbuds battery life and price"
+      ],
+      "responses": [
+        "**NovaPods Pro ANC ($179)** features 48dB hybrid active noise cancellation, Bluetooth 5.4 multipoint pairing, IPX5 sweat/water resistance, and up to 36 hours total battery life (9h buds + 27h USB-C/Qi2 case). Includes a 2-year hardware warranty."
+      ],
+      "quick_replies": [
+        "Add NovaPods Pro to inquiry",
+        "Check warranty",
+        "Any promo codes?"
+      ]
+    },
+    {
+      "tag": "product_keyboard",
+      "category": "Products",
+      "patterns": [
+        "tell me about keycraft 75",
+        "keycraft mechanical keyboard specs",
+        "is keycraft wireless",
+        "does keycraft work with mac and windows",
+        "keyboard switches and price"
+      ],
+      "responses": [
+        "**KeyCraft 75 Mechanical Keyboard ($149)** is a 75% gasket-mounted CNC aluminum keyboard with tri-mode connectivity (2.4GHz low-latency, Bluetooth 5.3, USB-C), hot-swappable tactile switches, PBT keycaps, and full macOS/Windows key remapping."
+      ],
+      "quick_replies": [
+        "Tell me about NovaPods Pro",
+        "Check shipping times",
+        "Bulk enterprise pricing"
+      ]
+    },
+    {
+      "tag": "pricing_plans",
+      "category": "Pricing & Plans",
+      "patterns": [
+        "how much does it cost",
+        "what are your prices",
+        "pricing plans",
+        "compare pricing",
+        "do you have team or business pricing",
+        "enterprise bulk discount",
+        "how much for office bulk order",
+        "cost of products"
+      ],
+      "responses": [
+        "Our hardware starts at **$69** (AeroStand Pro) up to **$179** (NovaPods Pro ANC). For commercial teams ordering **10+ units**, our **NovaGear Business Tier** offers **15%–25% volume discounts**, dedicated invoicing (Net-30), and priority replacement warranty."
+      ],
+      "quick_replies": [
+        "Request B2B quote",
+        "Any promo codes?",
+        "Browse bestsellers"
+      ]
+    },
+    {
+      "tag": "order_tracking",
+      "category": "Orders",
+      "patterns": [
+        "track my order",
+        "where is my package",
+        "order status",
+        "check my shipment",
+        "when will my order arrive",
+        "i want to track order",
+        "locate my parcel",
+        "has my order shipped yet",
+        "tracking number lookup"
+      ],
+      "responses": [
+        "I can look up your order status right away! Please share your **Order ID** (for example, `ORD-1042` or `ORD-2089`)."
+      ],
+      "quick_replies": [
+        "ORD-1042",
+        "ORD-2089",
+        "ORD-3150"
+      ],
+      "requires_slot": "order_id"
+    },
+    {
+      "tag": "shipping_delivery",
+      "category": "Shipping",
+      "patterns": [
+        "shipping policy",
+        "how long does shipping take",
+        "do you offer free shipping",
+        "express delivery options",
+        "international shipping",
+        "shipping cost and delivery time",
+        "how fast do you ship",
+        "do you ship worldwide"
+      ],
+      "responses": [
+        "We offer **FREE standard shipping** (3–5 business days) on all orders over **$75** ($7.99 flat rate below $75). **Express 2-Day Air** is available for $14.99, and we ship internationally to 40+ countries within 6–10 business days. Same-day dispatch applies to orders placed before 2:00 PM EST."
+      ],
+      "quick_replies": [
+        "Track my order",
+        "Return policy",
+        "Browse bestsellers"
+      ]
+    },
+    {
+      "tag": "returns_refunds",
+      "category": "Returns & Refunds",
+      "patterns": [
+        "return policy",
+        "how do i return an item",
+        "can i get a refund",
+        "money back guarantee",
+        "exchange defective product",
+        "how long do refunds take",
+        "i want to cancel or return my order",
+        "damaged item refund"
+      ],
+      "responses": [
+        "We offer a hassle-free **30-day money-back guarantee** with **free prepaid return labels** on unused or defective items. Once your return is scanned by the carrier, refunds are processed back to your original payment method within **3–5 business days**."
+      ],
+      "quick_replies": [
+        "Track my order",
+        "Warranty details",
+        "Contact human support"
+      ]
+    },
+    {
+      "tag": "warranty_support",
+      "category": "Support",
+      "patterns": [
+        "warranty coverage",
+        "how long is the warranty",
+        "my device stopped working",
+        "technical support",
+        "troubleshoot bluetooth pairing",
+        "keyboard not connecting",
+        "hardware defect replacement",
+        "product broken under warranty"
+      ],
+      "responses": [
+        "Every NovaGear device includes a **2-year commercial hardware warranty** covering manufacturing defects, battery degradation below 80%, and wireless receiver issues. For quick troubleshooting, try holding the pairing button for 5 seconds until the LED flashes blue—or I can connect you with a technical specialist."
+      ],
+      "quick_replies": [
+        "Return policy",
+        "Contact human support",
+        "Browse bestsellers"
+      ]
+    },
+    {
+      "tag": "promotions_discounts",
+      "category": "Promotions",
+      "patterns": [
+        "any promo codes",
+        "do you have a discount code",
+        "coupon code",
+        "student or bundle discount",
+        "current deals and offers",
+        "how to get a discount",
+        "sale or promotion"
+      ],
+      "responses": [
+        "Active promotions right now:\n- **`NOVA15`**: 15% off your first order over $100.\n- **`WORKSET20`**: Save $20 when bundling KeyCraft 75 + LumiBar Studio.\n- **Free Express Upgrade** on business orders over $350!"
+      ],
+      "quick_replies": [
+        "Browse bestsellers",
+        "Compare prices",
+        "Shipping & delivery"
+      ]
+    },
+    {
+      "tag": "payment_billing",
+      "category": "Billing",
+      "patterns": [
+        "what payment methods do you accept",
+        "can i pay with paypal or apple pay",
+        "do you accept credit cards",
+        "need a vat invoice or receipt",
+        "billing issue double charge",
+        "payment failed at checkout",
+        "net 30 corporate invoicing"
+      ],
+      "responses": [
+        "We accept **Visa, Mastercard, Amex, Apple Pay, Google Pay, PayPal**, and **Shop Pay**. Business accounts can also request **Net-30 ACH/wire invoicing** with downloadable PDF tax/VAT receipts in your order confirmation email."
+      ],
+      "quick_replies": [
+        "Request B2B quote",
+        "Track my order",
+        "Contact human support"
+      ]
+    },
+    {
+      "tag": "human_agent",
+      "category": "Escalation",
+      "patterns": [
+        "talk to a human",
+        "speak with an agent",
+        "connect me to customer service",
+        "live representative",
+        "i need real person support",
+        "contact support team",
+        "support phone number and email",
+        "what are your business hours"
+      ],
+      "responses": [
+        "I'd be happy to connect you with a NovaGear specialist! Our live team is available **Mon–Fri 8:00 AM–8:00 PM EST** and **Sat 9:00 AM–5:00 PM EST** at **support@novagear.store** or **+1 (800) 555-0194**. You can also leave your message directly via the quick ticket form below."
+      ],
+      "quick_replies": [
+        "Open support ticket",
+        "Track my order",
+        "Return policy"
+      ],
+      "action": "open_ticket_modal"
+    }
+  ],
+  "orders_db": {
+    "ORD-1042": {
+      "status": "In Transit",
+      "item": "NovaPods Pro ANC (Matte Graphite)",
+      "carrier": "FedEx Express",
+      "eta": "Tomorrow by 6:00 PM",
+      "tracking": "FX-884920144"
+    },
+    "ORD-2089": {
+      "status": "Delivered",
+      "item": "KeyCraft 75 Mechanical Keyboard + LumiBar Studio",
+      "carrier": "UPS Ground",
+      "eta": "Delivered Dec 12 at 2:14 PM",
+      "tracking": "1Z999AA10123456784"
+    },
+    "ORD-3150": {
+      "status": "Processing",
+      "item": "AeroStand Pro Laptop Riser (x2)",
+      "carrier": "DHL Commercial",
+      "eta": "Ships today before 5:00 PM EST",
+      "tracking": "Pending carrier scan"
+    }
+  }
+}

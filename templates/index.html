@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaGear — Smart Workspace &amp; Audio Hardware</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/storefront.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/chatbot-widget.css') }}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">NG</span>
+        <span class="brand-name">Nova<span>Gear</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#products">Products</a>
+        <a href="#business">B2B Pricing</a>
+        <a href="#orders">Track Order</a>
+        <a href="#ai-lab">AI Lab &amp; Metrics</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="headerChatBtn">
+          Ask Nova AI
+        </button>
+        <div class="cart-pill" id="cartBadge" aria-label="Shopping cart items">
+          Cart: <strong id="cartCount">0</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Commercial Storefront · Integrated Retrieval AI</span>
+          <h1>Precision workspace gear, backed by instant AI support.</h1>
+          <p class="hero-lead">
+            Explore NovaGear audio and ergonomic hardware—or ask <strong>Nova</strong>, our trained
+            retrieval-based chatbot, for instant answers on specs, pricing, bulk B2B quotes,
+            live order tracking, shipping, and returns.
+          </p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">Shop Bestsellers</a>
+            <button type="button" class="btn btn-secondary" id="heroOpenChat">
+              Launch Nova Assistant
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>&lt; 2 ms</strong><span>Avg NLP Inference</span></div>
+            <div><strong>14 Intents</strong><span>Commercial Pattern Bank</span></div>
+            <div><strong>24/7</strong><span>Instant Query Resolution</span></div>
+          </div>
+        </div>
+
+        <div class="hero-preview-card">
+          <div class="preview-header">
+            <span class="status-dot"></span>
+            <span>Try Instant Queries</span>
+          </div>
+          <p class="preview-sub">Click any commercial query below to test the integrated website widget:</p>
+          <div class="prompt-chips">
+            <button type="button" class="prompt-chip" data-chat-prompt="Tell me about NovaPods Pro">
+              "Tell me about NovaPods Pro"
+            </button>
+            <button type="button" class="prompt-chip" data-chat-prompt="Track order ORD-1042">
+              "Track order ORD-1042"
+            </button>
+            <button type="button" class="prompt-chip" data-chat-prompt="Do you offer free shipping?">
+              "Do you offer free shipping?"
+            </button>
+            <button type="button" class="prompt-chip" data-chat-prompt="Any promo codes available?">
+              "Any promo codes available?"
+            </button>
+            <button type="button" class="prompt-chip" data-chat-prompt="What is your return policy?">
+              "What is your return policy?"
+            </button>
+            <button type="button" class="prompt-chip" data-chat-prompt="Talk to a human agent">
+              "Talk to a human agent"
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Hardware Catalog</span>
+            <h2>Commercial Bestsellers</h2>
+          </div>
+          <p class="section-desc">Free shipping over $75 · 30-day money-back guarantee · 2-year warranty.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-badge">Bestseller</div>
+            <div class="product-visual visual-audio">ANC</div>
+            <h3>NovaPods Pro ANC</h3>
+            <p>48dB hybrid noise cancellation, Bluetooth 5.4 multipoint, IPX5, 36h battery.</p>
+            <div class="product-footer">
+              <span class="price">$179</span>
+              <div class="card-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-chat-prompt="Tell me about NovaPods Pro">Ask AI</button>
+                <button type="button" class="btn btn-sm btn-primary add-cart-btn" data-product="NovaPods Pro ANC">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-badge">Creator Pick</div>
+            <div class="product-visual visual-keys">75%</div>
+            <h3>KeyCraft 75 Mechanical</h3>
+            <p>CNC aluminum gasket mount, tri-mode wireless, hot-swappable tactile switches.</p>
+            <div class="product-footer">
+              <span class="price">$149</span>
+              <div class="card-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-chat-prompt="Tell me about KeyCraft 75">Ask AI</button>
+                <button type="button" class="btn btn-sm btn-primary add-cart-btn" data-product="KeyCraft 75 Mechanical">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-badge">Studio</div>
+            <div class="product-visual visual-light">CRI95</div>
+            <h3>LumiBar Studio Light</h3>
+            <p>Asymmetric zero-glare monitor light bar with wireless rotary dimmer puck.</p>
+            <div class="product-footer">
+              <span class="price">$89</span>
+              <div class="card-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-chat-prompt="Any bundle discounts?">Ask AI</button>
+                <button type="button" class="btn btn-sm btn-primary add-cart-btn" data-product="LumiBar Studio Light">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-badge">Ergonomic</div>
+            <div class="product-visual visual-stand">CNC</div>
+            <h3>AeroStand Pro Riser</h3>
+            <p>Precision-milled aluminum laptop stand with 360° swivel base and cable pass-through.</p>
+            <div class="product-footer">
+              <span class="price">$69</span>
+              <div class="card-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-chat-prompt="Compare pricing and warranty">Ask AI</button>
+                <button type="button" class="btn btn-sm btn-primary add-cart-btn" data-product="AeroStand Pro Riser">Add</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business & Order Lookup -->
+    <section class="section section-alt" id="business">
+      <div class="container split-grid">
+        <div class="info-card">
+          <span class="section-tag">Commercial Teams</span>
+          <h2>NovaGear Business &amp; B2B Tiers</h2>
+          <p>Equipping an engineering or support team? Unlock volume pricing, Net-30 invoicing, and priority hardware swaps.</p>
+          <ul class="feature-list">
+            <li><strong>10–49 units:</strong> 15% volume discount + free Express shipping</li>
+            <li><strong>50+ units:</strong> 25% volume discount + dedicated account manager</li>
+            <li><strong>Billing:</strong> Net-30 ACH/wire, VAT receipts, 2-year swap warranty</li>
+          </ul>
+          <button type="button" class="btn btn-primary" data-chat-prompt="Do you offer bulk business pricing?">
+            Ask AI About B2B Pricing
+          </button>
+        </div>
+
+        <div class="info-card" id="orders">
+          <span class="section-tag">Self-Service</span>
+          <h2>Instant Order Tracking</h2>
+          <p>Test multi-turn slot filling or direct entity extraction with our demo commercial orders:</p>
+          <div class="order-sample-list">
+            <button type="button" class="order-sample" data-chat-prompt="Track ORD-1042">
+              <strong>ORD-1042</strong>
+              <span>NovaPods Pro ANC · In Transit (FedEx)</span>
+            </button>
+            <button type="button" class="order-sample" data-chat-prompt="Track ORD-2089">
+              <strong>ORD-2089</strong>
+              <span>KeyCraft 75 + LumiBar · Delivered (UPS)</span>
+            </button>
+            <button type="button" class="order-sample" data-chat-prompt="Track ORD-3150">
+              <strong>ORD-3150</strong>
+              <span>AeroStand Pro x2 · Processing (DHL)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Optimization & Testing Lab -->
+    <section class="section" id="ai-lab">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Optimization &amp; Testing</span>
+            <h2>Chatbot Accuracy &amp; Engagement Lab</h2>
+          </div>
+          <div class="lab-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="runBenchmarkBtn">
+              Run 30-Case Accuracy Benchmark
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" id="refreshMetricsBtn">
+              Refresh Telemetry
+            </button>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <span class="metric-label">Trained Intents / Patterns</span>
+            <strong class="metric-value" id="metricTraining">--</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Held-Out Eval Accuracy</span>
+            <strong class="metric-value" id="metricEvalAcc">Click Benchmark</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Live Queries Handled</span>
+            <strong class="metric-value" id="metricTotalQueries">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Avg Response Latency</span>
+            <strong class="metric-value" id="metricLatency">0 ms</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">User CSAT (Thumbs Up)</span>
+            <strong class="metric-value" id="metricCsat">100%</strong>
+          </div>
+        </div>
+
+        <div class="lab-panels">
+          <div class="lab-panel">
+            <h3>Trained Commercial Pattern Bank</h3>
+            <div class="intent-table-wrap">
+              <table class="intent-table">
+                <thead>
+                  <tr>
+                    <th>Intent Tag</th>
+                    <th>Category</th>
+                    <th>Patterns</th>
+                    <th>Sample Pattern</th>
+                  </tr>
+                </thead>
+                <tbody id="intentTableBody">
+                  <tr><td colspan="4">Loading trained patterns...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="lab-panel">
+            <h3>Live Query Telemetry</h3>
+            <div id="telemetryLogs" class="telemetry-list">
+              <p class="muted">Send a message in the chatbot widget to inspect live intent confidence and latency.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>NovaGear Commercial Storefront · Retrieval-Based AI Chatbot (TF-IDF + Softmax Classifier)</p>
+      <p>{{ brand.support_email }} · {{ brand.support_phone }}</p>
+    </div>
+  </footer>
+
+  <!-- Support Ticket Escalation Modal -->
+  <div class="modal-backdrop hidden" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="ticketModalTitle">Connect with Human Support</h3>
+        <button type="button" class="modal-close" id="closeTicketModal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="ticketForm" class="ticket-form">
+        <label>
+          Full Name
+          <input type="text" name="name" placeholder="Alex Rivera" required />
+        </label>
+        <label>
+          Work or Personal Email
+          <input type="email" name="email" placeholder="alex@company.com" required />
+        </label>
+        <label>
+          How can our specialist help?
+          <textarea name="issue" rows="3" placeholder="Share your order ID or technical question..." required></textarea>
+        </label>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="cancelTicketBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Submit Ticket</button>
+        </div>
+        <p class="ticket-status" id="ticketStatus"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Embedded Commercial Chatbot Widget -->
+  <div class="nova-widget" id="novaWidget">
+    <button
+      type="button"
+      class="nova-launcher"
+      id="novaLauncher"
+      aria-label="Open Nova AI support chat"
+      aria-expanded="false"
+    >
+      <span class="launcher-icon" aria-hidden="true">AI</span>
+      <span class="launcher-label">Chat with Nova</span>
+      <span class="launcher-badge" id="novaUnreadBadge">1</span>
+    </button>
+
+    <section class="nova-window hidden" id="novaWindow" aria-label="NovaGear AI Chatbot">
+      <header class="nova-header">
+        <div class="nova-agent-info">
+          <div class="nova-avatar">N</div>
+          <div>
+            <h3>Nova · AI Support</h3>
+            <p><span class="online-dot"></span> Instant retrieval model online</p>
+          </div>
+        </div>
+        <div class="nova-header-actions">
+          <button type="button" class="icon-btn" id="novaResetBtn" title="Reset conversation" aria-label="Reset conversation">↺</button>
+          <button type="button" class="icon-btn" id="novaCloseBtn" title="Minimize chat" aria-label="Minimize chat">✕</button>
+        </div>
+      </header>
+
+      <div class="nova-messages" id="novaMessages" role="log" aria-live="polite"></div>
+
+      <div class="nova-quick-replies" id="novaQuickReplies"></div>
+
+      <form class="nova-input-bar" id="novaChatForm">
+        <input
+          type="text"
+          id="novaInput"
+          placeholder="Ask about products, ORD-1042, shipping..."
+          autocomplete="off"
+          maxlength="1000"
+          required
+        />
+        <button type="submit" class="nova-send-btn" id="novaSendBtn" aria-label="Send message">
+          Send
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/chatbot-widget.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/storefront.js') }}"></script>
+</body>
+</html>
